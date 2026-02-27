@@ -1,33 +1,43 @@
-# Created by GitHub
-
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[cod]
 *$py.class
 
+# C extensions
+*.so
+
 # Distribution / packaging
 .Python
 env/
-venv/
-ENV/
-venv.bak/
+built/
+dist/
 *.egg-info/
-.dist-info/
+.installed.cfg
 *.egg
+MANIFEST
 
 # Logs
 *.log
 
-# Temporary files
-*.tmp
-*.temp
+# Unit test / coverage reports
+htmlcov/
+kcov.json
+.coverage
+.coverage.*
+*.cover
 
-# MacOS
+# dotenv
+.env
+
+# Node.js dependencies
+node_modules/
+package-lock.json
+
+# Common development files
+*.swp
 .DS_Store
+*.sublime-workspace
+*.sublime-project
 
-# Linux
+# Temporary files
 *~
-
-# Windows
-Thumbs.db
-ehthumbs.db
